@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AI-Driven Smart Grid project website – intelligent forecasting, anomaly detection, renewable integration and energy optimization.">
+<title>SmartGrid AI | Intelligent Energy for a Smarter Future</title>
+<style>
+:root{--navy:#071a33;--blue:#0b5ed7;--cyan:#12b8d6;--green:#22c55e;--ink:#10233f;--muted:#64748b;--light:#f5f9ff;--white:#fff;--line:#dbe7f4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:100;background:rgba(7,26,51,.96);backdrop-filter:blur(12px);color:#fff;padding:16px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:21px;letter-spacing:.4px}
+.logo span{color:#22d3ee}
+.navlinks{display:flex;gap:24px;font-size:14px}
+.navlinks a:hover{color:#67e8f9}
+.hero{min-height:88vh;display:flex;align-items:center;padding:80px 8%;background:radial-gradient(circle at 75% 25%,#1557a5 0,#0b2c55 32%,#071a33 72%);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(103,232,249,.2);border-radius:50%;right:-150px;top:-100px;box-shadow:0 0 0 70px rgba(103,232,249,.04),0 0 0 140px rgba(103,232,249,.025)}
+.hero-inner{max-width:1100px;margin:auto;width:100%;position:relative;z-index:2}
+.badge{display:inline-block;padding:7px 13px;border:1px solid rgba(103,232,249,.45);background:rgba(18,184,214,.1);border-radius:999px;color:#a5f3fc;font-size:13px;margin-bottom:20px}
+.hero h1{font-size:clamp(44px,7vw,78px);line-height:1.02;max-width:900px;margin-bottom:22px}
+.gradient{background:linear-gradient(90deg,#fff,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:19px;max-width:760px;color:#d9e8f8}
+.actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 20px;border-radius:8px;font-weight:700;display:inline-block}
+.primary{background:#22d3ee;color:#06182d}.secondary{border:1px solid #7dd3fc;color:#fff}
+section{padding:80px 7%;max-width:1160px;margin:auto}
+section.alt{max-width:none;background:var(--light)}
+.section-head{margin-bottom:36px}
+.kicker{color:var(--blue);font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:36px;line-height:1.2;margin-top:7px}
+.lead{color:var(--muted);max-width:760px;margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:0 8px 30px rgba(7,26,51,.06);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 35px rgba(7,26,51,.11)}
+.icon{font-size:28px;margin-bottom:14px}
+.card h3{margin-bottom:8px;font-size:19px}
+.card p{color:var(--muted);font-size:14px}
+.statbar{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:30px}
+.stat{padding:20px;border-radius:12px;background:#fff;border:1px solid var(--line);text-align:center}
+.stat strong{display:block;font-size:28px;color:var(--blue)}
+.stat span{font-size:13px;color:var(--muted)}
+.arch{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:stretch}
+.flow{display:flex;flex-direction:column;gap:10px}
+.flow div{padding:15px;border-radius:10px;background:#fff;border:1px solid var(--line);font-weight:700}
+.flow div:not(:last-child):after{content:"↓";display:block;text-align:center;margin:-3px 0 -9px;color:var(--blue)}
+.callout{background:linear-gradient(135deg,#071a33,#0c4475);color:#fff;border-radius:18px;padding:34px}
+.callout p{color:#dbeafe;margin-top:10px}
+.tech{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tech span{padding:8px 12px;background:#eaf3ff;color:#174b8c;border-radius:999px;font-size:13px;font-weight:700}
+.roadmap{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{position:relative;padding:25px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.step:before{counter-increment:step;content:counter(step);display:flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#0b5ed7;color:#fff;font-weight:800;margin-bottom:13px}
+.contact{max-width:none;background:#071a33;color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#cbdcf0;margin:10px auto;max-width:700px}
+footer{background:#04101f;color:#91a7c0;text-align:center;padding:20px;font-size:12px}
+.mobile{display:none}
+@media(max-width:850px){.navlinks{display:none}.mobile{display:block}.hero{min-height:78vh}.arch{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr 1fr}.statbar{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){section{padding:60px 6%}.hero{padding:60px 6%}.hero h1{font-size:44px}.roadmap{grid-template-columns:1fr}.statbar{grid-template-columns:1fr}.actions{flex-direction:column}.btn{text-align:center}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#home">⚡ SmartGrid <span>AI</span></a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#features">Features</a><a href="#ai">AI/ML</a>
+    <a href="#architecture">Architecture</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a>
+  </div>
+  <div class="mobile">☰</div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <span class="badge">AI • ENERGY • GRID INTELLIGENCE</span>
+    <h1>Building a <span class="gradient">smarter, safer</span> energy future.</h1>
+    <p>AI-Driven Smart Grid is a project concept that combines intelligent data analysis, machine learning and connected energy systems to forecast demand, detect anomalies and support efficient grid operations.</p>
+    <div class="actions">
+      <a class="btn primary" href="#features">Explore the Solution</a>
+      <a class="btn secondary" href="#architecture">View Architecture</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="section-head"><div class="kicker">About the project</div><h2>From raw energy data to intelligent decisions.</h2>
+  <p class="lead">Traditional grids generate large volumes of measurements. SmartGrid AI aims to turn those measurements into useful predictions and alerts that can support reliability, renewable integration and energy optimization.</p></div>
+  <div class="statbar">
+    <div class="stat"><strong>01</strong><span>Load Forecasting</span></div>
+    <div class="stat"><strong>02</strong><span>Anomaly Detection</span></div>
+    <div class="stat"><strong>03</strong><span>Energy Optimization</span></div>
+    <div class="stat"><strong>04</strong><span>Smart Monitoring</span></div>
+  </div>
+</section>
+
+<section class="alt" id="features">
+  <div style="max-width:1160px;margin:auto">
+    <div class="section-head"><div class="kicker">Core features</div><h2>Designed around real grid challenges.</h2><p class="lead">The proposed solution focuses on practical capabilities that can be developed and tested using historical and simulated energy data.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">📈</div><h3>Load Forecasting</h3><p>Predict future electricity demand from historical consumption, weather and time-based features.</p></article>
+      <article class="card"><div class="icon">🚨</div><h3>Fault & Anomaly Detection</h3><p>Identify unusual patterns that may indicate faults, abnormal consumption or operational events.</p></article>
+      <article class="card"><div class="icon">🌱</div><h3>Renewable Integration</h3><p>Use forecasting and analytics to better understand variable solar and other distributed energy resources.</p></article>
+      <article class="card"><div class="icon">⚙️</div><h3>Energy Optimization</h3><p>Support decisions around demand response, storage and efficient use of available energy.</p></article>
+      <article class="card"><div class="icon">📡</div><h3>Smart Monitoring</h3><p>Bring sensor and meter information together for a clearer view of grid conditions.</p></article>
+      <article class="card"><div class="icon">🛡️</div><h3>Resilience & Security</h3><p>Design the system with monitoring, validation and responsible AI practices for critical infrastructure.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="section-head"><div class="kicker">AI / ML layer</div><h2>Where artificial intelligence fits.</h2><p class="lead">Different models can be selected according to the data and the engineering problem.</p></div>
+  <div class="cards">
+    <div class="card"><h3>Time-Series Forecasting</h3><p>Regression, tree-based models and recurrent/deep-learning approaches can learn demand patterns and produce short-term forecasts.</p></div>
+    <div class="card"><h3>Classification</h3><p>Classification models can help categorize operating conditions or known fault/event types from labelled measurements.</p></div>
+    <div class="card"><h3>Anomaly Detection</h3><p>Unsupervised or semi-supervised methods can flag observations that differ significantly from learned normal behaviour.</p></div>
+    <div class="card"><h3>Optimization & RL</h3><p>Optimization or reinforcement-learning methods can be explored for control and decision-making after safe simulation and validation.</p></div>
+  </div>
+  <div class="tech"><span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>TensorFlow / PyTorch</span><span>FastAPI</span><span>SQL</span><span>Cloud / Edge</span></div>
+</section>
+
+<section class="alt" id="architecture">
+  <div style="max-width:1160px;margin:auto">
+    <div class="section-head"><div class="kicker">System architecture</div><h2>A practical end-to-end pipeline.</h2></div>
+    <div class="arch">
+      <div class="flow">
+        <div>📡 Sensors & Smart Meters</div>
+        <div>🗄️ Data Collection & Storage</div>
+        <div>🧹 Data Cleaning & Feature Engineering</div>
+        <div>🧠 ML Models & Analytics</div>
+        <div>📊 Dashboard, Alerts & Recommendations</div>
+      </div>
+      <div class="callout">
+        <h3>Engineering principle</h3>
+        <p>The AI model is only one part of the solution. Reliable data pipelines, validation, monitoring, cybersecurity, explainability and human review are essential when software supports critical energy infrastructure.</p>
+        <div class="tech"><span style="background:#153f65;color:#dbeafe">Data Quality</span><span style="background:#153f65;color:#dbeafe">Model Validation</span><span style="background:#153f65;color:#dbeafe">Monitoring</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="section-head"><div class="kicker">Development roadmap</div><h2>From student prototype to working demo.</h2></div>
+  <div class="roadmap">
+    <div class="step"><h3>Research</h3><p>Study smart-grid architecture, datasets and suitable ML methods.</p></div>
+    <div class="step"><h3>Prototype</h3><p>Clean a dataset and build a first forecasting or anomaly-detection model.</p></div>
+    <div class="step"><h3>Integrate</h3><p>Connect the model to an API and create a simple monitoring dashboard.</p></div>
+    <div class="step"><h3>Validate</h3><p>Measure accuracy, test edge cases and document limitations before demonstration.</p></div>
+  </div>
+</section>
+
+<section id="impact">
+  <div class="section-head"><div class="kicker">Expected impact</div><h2>Why this idea matters.</h2></div>
+  <div class="cards">
+    <div class="card"><h3>Better Planning</h3><p>Forecasting can help anticipate demand and renewable variability.</p></div>
+    <div class="card"><h3>Faster Awareness</h3><p>Automated analytics can surface unusual patterns for operator review.</p></div>
+    <div class="card"><h3>Efficient Operation</h3><p>Data-driven decisions can support more efficient use of generation, storage and flexible loads.</p></div>
+    <div class="card"><h3>Scalable Learning</h3><p>The project provides a practical path to learn AI, data engineering, cloud and energy technologies together.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Smart energy starts with smarter decisions.</h2>
+  <p>This project is an academic prototype concept by Gokul Chandru V, a Computer Science Engineering student interested in AI, software development and smart-grid technology.</p>
+  <p>📧 gokulchandru004@gmail.com &nbsp; | &nbsp; 📍 Tirunelveli, Tamil Nadu</p>
+</section>
+
+<footer>© 2026 SmartGrid AI • Academic Project Website • Built with HTML & CSS</footer>
+</body>
+</html>
